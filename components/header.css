@@ -1,0 +1,18 @@
+/* Header specific styles */
+header {
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+/* When background changes, ensure no border appears */
+header.bg-background,
+header.bg-background\/95,
+header[class*="bg-"] {
+  border-bottom: none !important;
+}
+
+/* Ensure scroller takes full height */
+.full-height-scroller {
+  height: 100vh;
+  height: 100dvh; /* For mobile browsers with dynamic viewport height */
+}
